@@ -1,4 +1,4 @@
-const CACHE_NAME = 'cihan-seferi-gh-v1';
+const CACHE_NAME = 'cihan-seferi-gh-v2';
 const ASSETS = [
   './',
   './index.html',
